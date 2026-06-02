@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Felex Ongera Manyara — Computer Science & ICT Portfolio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --primary:#2563eb;   /* blue */
+      --accent:#14b8a6;    /* teal */
+      --light:#f8fafc;
+      --text:#0f172a;
+      --muted:#64748b;
+    }
+
+    body{
+      background:#ffffff;
+      color:var(--text);
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+    }
+
+    .navbar{
+      background:#ffffff;
+      border-bottom:1px solid #e5e7eb;
+    }
+
+    .brand-pill{
+      background:linear-gradient(90deg,var(--primary),var(--accent));
+      color:#fff;
+      padding:6px 14px;
+      border-radius:999px;
+      font-weight:600;
+    }
+
+    .hero{
+      background:linear-gradient(120deg,#eff6ff,#ecfeff);
+      padding:60px 0;
+    }
+
+    .hero-card{
+      background:#ffffff;
+      border-radius:16px;
+      padding:32px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    }
+
+    .section-title{
+      color:var(--primary);
+      font-weight:700;
+    }
+
+    .skill-badge{
+      background:#f1f5f9;
+      color:#0f172a;
+      padding:8px 14px;
+      border-radius:999px;
+      margin:6px;
+      display:inline-block;
+      font-size:0.9rem;
+    }
+
+    .card{
+      border:0;
+      border-radius:16px;
+      box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    }
+
+    .project-thumb{
+      height:180px;
+      object-fit:cover;
+      border-top-left-radius:16px;
+      border-top-right-radius:16px;
+    }
+
+    .btn-primary{
+      background:linear-gradient(90deg,var(--primary),var(--accent));
+      border:0;
+      border-radius:999px;
+      font-weight:600;
+      padding:10px 22px;
+    }
+
+    footer{
+      background:#f8fafc;
+      color:var(--muted);
+      padding:30px 0;
+      margin-top:60px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg">
+  <div class="container-xl">
+    <a class="navbar-brand d-flex align-items-center gap-2">
+      <span class="brand-pill">Felex</span>
+      <strong>Ongera Manyara</strong>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container-xl">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <div class="hero-card">
+          <h1 class="display-6 fw-bold">Felex Ongera Manyara</h1>
+          <p class="lead text-muted">
+            Computer Science Graduate • ICT & Data Support Specialist
+          </p>
+
+          <p class="text-muted">
+            Detail-oriented ICT graduate with hands-on experience in data entry,
+            document management, system support, and reporting across healthcare,
+            academic, and corporate environments.
+          </p>
+
+          <div class="d-flex gap-3 mt-4">
+            <a href="https://github.com/Felix715" class="btn btn-primary">GitHub</a>
+            <a href="#contact" class="btn btn-outline-primary rounded-pill px-4">Contact Me</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5 mt-4 mt-lg-0">
+        <div class="card p-4">
+          <h5 class="fw-bold">Quick Profile</h5>
+          <ul class="text-muted small mt-3">
+            <li>BSc Computer Science (Second-Class Honors)</li>
+            <li>Strong data accuracy & documentation</li>
+            <li>Healthcare & corporate ICT experience</li>
+            <li>Python • SQL • Excel • Git</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container-xl my-5">
+  <h3 class="section-title mb-3">About Me</h3>
+  <p class="text-muted">
+    I am a motivated and adaptable Computer Science graduate from Masinde Muliro
+    University of Science and Technology (2023), with strong analytical,
+    technical, and problem-solving skills applicable across ICT, healthcare,
+    data, and administrative environments.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="container-xl my-5">
+  <h3 class="section-title mb-3">Skills & Tools</h3>
+  <div>
+    <span class="skill-badge">Python</span>
+    <span class="skill-badge">SQL</span>
+    <span class="skill-badge">Data Analysis</span>
+    <span class="skill-badge">Statistics</span>
+    <span class="skill-badge">Microsoft Excel</span>
+    <span class="skill-badge">Word & PowerPoint</span>
+    <span class="skill-badge">Google Workspace</span>
+    <span class="skill-badge">HTML & CSS</span>
+    <span class="skill-badge">Git & Version Control</span>
+    <span class="skill-badge">Records Management</span>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="portfolio" class="container-xl my-5">
+  <h3 class="section-title mb-4">Experience & Projects</h3>
+
+  <div class="row g-4">
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100">
+        <img src="IMAGES/ICT-Internship.png" class="project-thumb">
+        <div class="card-body">
+          <h5 class="fw-bold">ICT Internship — MMUST</h5>
+          <p class="text-muted small">
+            Data entry, document transcription, system documentation,
+            and organized ICT records management.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100">
+        <img src="IMAGES/IT-Support-Company.jpg" class="project-thumb">
+        <div class="card-body">
+          <h5 class="fw-bold">ICT Support — KTRH</h5>
+          <p class="text-muted small">
+            Maintained hospital ICT systems, supported networking issues,
+            and ensured accurate and secure data handling.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100">
+        <img src="IMAGES/mawingu.png" class="project-thumb">
+        <div class="card-body">
+          <h5 class="fw-bold">Sales & Data Systems — Mawingu</h5>
+          <p class="text-muted small">
+            Managed customer data, sales documentation,
+            and improved reporting efficiency leading to 80% growth.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container-xl my-5">
+  <h3 class="section-title mb-3">Contact</h3>
+  <p class="text-muted">
+    Nairobi, Kenya<br>
+    +254726 494 198 / +254783 658 401<br>
+    manyarafellowx@gmail.com
+  </p>
+
+  <p>
+    <a href="https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile">
+      LinkedIn Profile
+    </a>
+  </p>
+</section>
+
+<footer class="text-center">
+  © 2026 Felex Ongera Manyara — Computer Science & ICT Portfolio
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
